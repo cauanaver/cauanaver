@@ -16,7 +16,6 @@ HTML · CSS · JavaScript · Git · GitHub
 
 - https://cauanaver.github.io/lista-de-tarefas/
 - https://cauanaver.github.io/barbearia/
-- https://cauanaver.github.io/clima/
 - https://cauanaver.github.io/Calculo-Tintas/
 - https://cauanaver.github.io/formas-geometricas/
 - https://cauanaver.github.io/IMC/
